@@ -98,7 +98,7 @@ function grassCard() {
 export async function buildCampus(renderer, opts = {}) {
   seed = 11;
   const scene = new THREE.Scene(); scene.name = 'KV2_PLW_Patiala';
-  const load = (n) => new THREE.TextureLoader().loadAsync((opts.texPath || 'tex/') + n + '.jpg').then((t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; });
+  const load = (n) => new THREE.TextureLoader().loadAsync((opts.texPath || './') + n + '.jpg').then((t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; });
   const [tGate, tFront, tWel, tM1, tM2, tRang, tBanner, tArt, tPhotos, tNotice, tFrames, tClock, tQuote] = await Promise.all(['gate', 'front', 'wel', 'm1', 'm2', 'rang', 'banner', 'art', 'photos', 'notice', 'frames', 'clock', 'quote'].map(load));
 
   const std = (name, o) => Object.assign(new THREE.MeshStandardMaterial({ roughness: .9, metalness: 0, ...o }), { name });
