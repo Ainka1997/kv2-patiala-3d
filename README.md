@@ -12,7 +12,7 @@ A walk-around 3D model of my school, Kendriya Vidyalaya No. 2, PLW Patiala, buil
 
 - `index.html`: the page, buttons and walking controls
 - `campus.js`: the whole campus, lighting and camera tour, in metres
-- `tex/`: name boards, murals and wall displays
+- `.jpg` files: name boards, murals and wall displays
 
 ## Run it on your computer
 
